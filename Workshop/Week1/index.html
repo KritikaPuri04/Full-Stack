@@ -3,287 +3,487 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LearnSpace - Student Learning Hub</title>
+    <title>LearnSpace - Online Learning Platform</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
-    <div class="logo">learnspace</div>
+    <!-- HEADER -->
+    <header>
+        <a href="#home" class="logo">
+            <i class="fa-solid fa-graduation-cap"></i> LearnSpace
+        </a>
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#courses">Courses</a>
-        <a href="#subjects">Subjects</a>
-        <a href="#resources">Study Resources</a>
-    </nav>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#courses">Courses</a>
+            <a href="#resources">Resources</a>
+        </nav>
 
-    <a href="#courses" class="header-button">Browse courses</a>
-</header>
+        <a href="#courses" class="button">Explore Courses</a>
+    </header>
 
-<main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
 
-    <!-- Welcome Section -->
-    <section class="welcome" id="home">
+        <div class="hero-text">
+            <p class="small-heading">WELCOME TO LEARNSPACE</p>
 
-        <div class="welcome-text">
-            <p class="label">YOUR STUDY SPACE</p>
-
-            <h1>Learning starts<br>with curiosity.</h1>
+            <h1>
+                Learn New Skills.
+                <span>Build Your Future.</span>
+            </h1>
 
             <p>
-                Looking to learn something new or improve a skill?
-                Find useful courses, tutorials and study materials
-                all in one place.
+                Explore online courses, educational videos, study notes
+                and audio resources to improve your knowledge and skills.
             </p>
 
-            <a href="#courses" class="main-button">Explore learning materials</a>
+            <form class="search-box" action="#courses">
+                <input type="text" placeholder="Search for a course..." aria-label="Search for a course">
+                <button class="button" type="submit">Search</button>
+            </form>
+
+            <p class="students">
+                <i class="fa-solid fa-users"></i>
+                Learning made simple for everyone.
+            </p>
         </div>
 
-        <figure>
-            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=900"
-                 alt="University students studying together">
-            <figcaption>A good place to begin your next learning journey.</figcaption>
+        <figure class="hero-image">
+            <img src="https://media.vitecoelearning.eu/vitecoelearning.eu/wp-content/uploads/2023/09/e-learning-1-sito-EN.jpg"
+                 alt="E-learning and digital education">
+            <figcaption>Learn, explore and grow with LearnSpace.</figcaption>
         </figure>
 
     </section>
 
+    <!-- STATISTICS -->
+    <section class="stats">
 
-    <!-- Subjects -->
-    <section class="content-section" id="subjects">
+        <article>
+            <h2>100+</h2>
+            <p>Learning Resources</p>
+        </article>
 
-        <div class="heading">
-            <p class="label">SUBJECT AREAS</p>
-            <h2>Browse by subject</h2>
-            <p>Choose an area you are interested in.</p>
-        </div>
+        <article>
+            <h2>20+</h2>
+            <p>Courses</p>
+        </article>
 
-        <div class="subjects">
+        <article>
+            <h2>6</h2>
+            <p>Categories</p>
+        </article>
 
-            <a href="#courses" class="subject">
-                <span>01</span>
-                <h3>Computing and IT</h3>
-                <p>Programming, web development and technology.</p>
-            </a>
-
-            <a href="#courses" class="subject">
-                <span>02</span>
-                <h3>Creative Design</h3>
-                <p>Graphic design, digital art and creativity.</p>
-            </a>
-
-            <a href="#courses" class="subject">
-                <span>03</span>
-                <h3>Business Studies</h3>
-                <p>Management, marketing and business skills.</p>
-            </a>
-
-            <a href="#courses" class="subject">
-                <span>04</span>
-                <h3>Personal Development</h3>
-                <p>Communication, productivity and study skills.</p>
-            </a>
-
-        </div>
+        <article>
+            <h2>24/7</h2>
+            <p>Learn Anytime</p>
+        </article>
 
     </section>
 
-
-    <!-- Courses -->
-    <section class="content-section courses" id="courses">
+    <!-- CATEGORIES -->
+    <section class="section" id="categories">
 
         <div class="heading">
-            <p class="label">COURSE LIBRARY</p>
-            <h2>Courses to get you started</h2>
-            <p>Here are a few resources worth exploring.</p>
+            <p class="small-heading">EXPLORE SUBJECTS</p>
+            <h2>Browse Learning Categories</h2>
+            <p>Explore different subjects and find something new to learn.</p>
         </div>
 
-        <div class="course-list">
+        <div class="category-grid">
 
-            <article class="course">
-                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700"
-                     alt="Computer and notebook on a desk">
-
-                <div class="course-content">
-                    <p class="course-category">COMPUTING AND IT</p>
-                    <h3>Introduction to Web Development</h3>
-                    <p>
-                        Get familiar with HTML and CSS and learn
-                        how a basic website is put together.
-                    </p>
-                    <div class="course-bottom">
-                        <span>Beginner · 4 weeks</span>
-                        <a href="#resources">View details →</a>
-                    </div>
-                </div>
+            <article class="category-card">
+                <i class="fa-solid fa-code"></i>
+                <h3>Programming</h3>
+                <p>Learn coding skills.</p>
             </article>
 
-
-            <article class="course">
-                <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?w=700"
-                     alt="Design sketches and creative materials">
-
-                <div class="course-content">
-                    <p class="course-category">CREATIVE DESIGN</p>
-                    <h3>Graphic Design Fundamentals</h3>
-                    <p>
-                        Learn about colour combinations, typography
-                        and creating balanced designs.
-                    </p>
-                    <div class="course-bottom">
-                        <span>Beginner · 3 weeks</span>
-                        <a href="#resources">View details →</a>
-                    </div>
-                </div>
+            <article class="category-card">
+                <i class="fa-solid fa-palette"></i>
+                <h3>Design</h3>
+                <p>Explore creativity.</p>
             </article>
 
+            <article class="category-card">
+                <i class="fa-solid fa-database"></i>
+                <h3>Technology</h3>
+                <p>Discover technology.</p>
+            </article>
 
-            <article class="course">
-                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=700"
-                     alt="Notes and laptop used for business planning">
+            <article class="category-card">
+                <i class="fa-solid fa-chart-line"></i>
+                <h3>Business</h3>
+                <p>Learn business skills.</p>
+            </article>
 
-                <div class="course-content">
-                    <p class="course-category">BUSINESS STUDIES</p>
-                    <h3>Getting Started with Project Management</h3>
-                    <p>
-                        Understand how to plan tasks, organise
-                        your work and manage your time.
-                    </p>
-                    <div class="course-bottom">
-                        <span>Beginner · 2 weeks</span>
-                        <a href="#resources">View details →</a>
-                    </div>
-                </div>
+            <article class="category-card">
+                <i class="fa-solid fa-language"></i>
+                <h3>Languages</h3>
+                <p>Learn new languages.</p>
+            </article>
+
+            <article class="category-card">
+                <i class="fa-solid fa-book-open"></i>
+                <h3>Education</h3>
+                <p>Expand your knowledge.</p>
             </article>
 
         </div>
 
     </section>
 
+    <!-- COURSES -->
+    <section class="section" id="courses">
 
-    <!-- Study Information and Sidebar -->
-    <section class="study-area content-section" id="resources">
+        <div class="heading">
+            <p class="small-heading">POPULAR COURSES</p>
+            <h2>Explore Our Courses</h2>
+            <p>Start learning new skills with these featured courses.</p>
+        </div>
 
-        <div class="study-main">
+        <div class="course-grid">
 
-            <p class="label">STUDY CORNER</p>
-            <h2>Some useful ways to study</h2>
+            <article class="course-card">
+
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=800&q=80"
+                     alt="Programming on a computer">
+
+                <div class="course-content">
+                    <p class="course-category">Programming</p>
+
+                    <h3>Introduction to Python</h3>
+
+                    <p>
+                        Learn Python programming, basic syntax,
+                        variables and simple programs.
+                    </p>
+
+                    <p class="rating">
+                        <i class="fa-solid fa-star"></i> Beginner Level
+                    </p>
+
+                    <a href="#resources" class="button">Start Learning</a>
+                </div>
+
+            </article>
+
+            <article class="course-card">
+
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"
+                     alt="Web development workspace">
+
+                <div class="course-content">
+                    <p class="course-category">Web Development</p>
+
+                    <h3>HTML & CSS</h3>
+
+                    <p>
+                        Learn how to build websites using HTML
+                        and CSS.
+                    </p>
+
+                    <p class="rating">
+                        <i class="fa-solid fa-star"></i> Beginner Level
+                    </p>
+
+                    <a href="#resources" class="button">Start Learning</a>
+                </div>
+
+            </article>
+
+            <article class="course-card">
+
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80"
+                     alt="Data charts and analytics">
+
+                <div class="course-content">
+                    <p class="course-category">Data</p>
+
+                    <h3>Data Analysis Basics</h3>
+
+                    <p>
+                        Understand data, charts and the basics
+                        of analysing information.
+                    </p>
+
+                    <p class="rating">
+                        <i class="fa-solid fa-star"></i> Beginner Level
+                    </p>
+
+                    <a href="#resources" class="button">Start Learning</a>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- LEARNING RESOURCES -->
+    <section class="section" id="resources">
+
+        <div class="heading">
+            <p class="small-heading">LEARNING MATERIALS</p>
+            <h2>Learning Resources</h2>
+            <p>Learn through notes, video lessons and audio materials.</p>
+        </div>
+
+        <div class="resource-layout">
+
+            <!-- STUDY NOTES -->
+            <div class="resource-content">
+
+                <article class="resource-card">
+
+                    <i class="fa-solid fa-book"></i>
+
+                    <div>
+                        <h3>Study Notes</h3>
+
+                        <p>
+                            Use study notes to revise important concepts
+                            and improve your understanding.
+                        </p>
+
+                        <ul>
+                            <li>Programming fundamentals</li>
+                            <li>Web development notes</li>
+                            <li>Study and revision tips</li>
+                        </ul>
+
+                        <a href="https://www.w3schools.com/"
+                           target="_blank" rel="noopener">
+                            Explore Study Notes
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+
+                </article>
+
+                <!-- VIDEO LEARNING -->
+                <article class="resource-card">
+
+                    <i class="fa-solid fa-video"></i>
+
+                    <div class="resource-details">
+                        <h3>Video Learning</h3>
+
+                        <p>
+                            Watch a short video to explore visual learning
+                            and educational content.
+                        </p>
+
+                        <video id="studyVideo" controls playsinline preload="metadata">
+                            <source src="online-learning.mp4" 
+                                    type="video/mp4">
+                            Your browser does not support video playback.
+                        </video>
+                        
+                        <p class="media-caption">
+                            <i class="fa-solid fa-circle-play"></i>
+                            Short video lesson
+                        </p>
+                    </div>
+
+                </article>
+
+                <!-- AUDIO LEARNING -->
+                <article class="resource-card">
+
+                    <i class="fa-solid fa-headphones"></i>
+
+                    <div class="resource-details">
+                        <h3>Study Podcast</h3>
+
+                        <p>
+                            Listen to a short audio clip while studying
+                            or revising your lessons.
+                        </p>
+
+                        <audio id="studyAudio" controls preload="metadata">
+                            <source src="study-audio.mp3" type="audio/mpeg">
+                            Your browser does not support audio.
+                        </audio>
+
+                        <p class="media-caption">
+                            <i class="fa-solid fa-headphones"></i>
+                            10-second listening clip
+                        </p>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <!-- SIDEBAR -->
+            <aside>
+
+                <h2><i class="fa-solid fa-calendar-check"></i> Weekly Study Plan</h2>
+
+                <ul class="study-list">
+
+                    <li>
+                        <i class="fa-solid fa-code"></i>
+                        Monday - Programming
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-globe"></i>
+                        Tuesday - Web Development
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-database"></i>
+                        Wednesday - Database
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-palette"></i>
+                        Thursday - Design
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-book"></i>
+                        Friday - Revision
+                    </li>
+
+                </ul>
+
+                <div class="announcement">
+
+                    <h3>
+                        <i class="fa-solid fa-bullhorn"></i>
+                        Announcement
+                    </h3>
+
+                    <p>
+                        Explore new courses and learning materials
+                        to improve your knowledge.
+                    </p>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </section>
+
+    <!-- BOTTOM SECTION -->
+    <section class="bottom-section">
+
+        <div>
+            <h2>Start Your Learning Journey Today!</h2>
 
             <p>
-                Everyone has a different way of learning.
-                Some people prefer reading, while others learn
-                better through videos or practical examples.
-                Try different methods and see what works for you.
+                Explore new skills, learn at your own pace
+                and build your future with LearnSpace.
             </p>
-
-            <figure>
-                <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800"
-                     alt="Open notebook with study notes">
-                <figcaption>Take notes and keep track of what you learn.</figcaption>
-            </figure>
-
-            <h3>Before your next study session</h3>
-
-            <ul>
-                <li>Decide what you want to finish.</li>
-                <li>Keep your notes and materials ready.</li>
-                <li>Take short breaks when needed.</li>
-                <li>Review what you have learned.</li>
-            </ul>
-
         </div>
 
+        <a href="#courses" class="button">Explore Courses</a>
 
-        <aside>
+    </section>
 
-            <div class="side-box">
-                <p class="label">STUDENT NOTICEBOARD</p>
-                <h3>New resources available</h3>
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <!-- ABOUT LEARNSPACE -->
+            <div>
+                <h2>
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    LearnSpace
+                </h2>
+
                 <p>
-                    Have a look through the study materials
-                    and tutorials in our learning library.
+                    An online learning platform that helps students
+                    explore courses, study notes, videos and audio resources.
                 </p>
             </div>
 
-            <div class="side-box">
-                <p class="label">THIS WEEK</p>
-                <h3>My study checklist</h3>
+            <!-- SOCIAL MEDIA ICONS -->
+            <div class="social-links">
 
-                <ul>
-                    <li>Choose a course</li>
-                    <li>Read one chapter</li>
-                    <li>Watch a tutorial</li>
-                    <li>Review class notes</li>
-                </ul>
+                <a href="https://www.instagram.com/"
+                   target="_blank" rel="noopener"
+                   aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://www.facebook.com/"
+                   target="_blank" rel="noopener"
+                   aria-label="Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/"
+                   target="_blank" rel="noopener"
+                   aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+                <a href="https://www.youtube.com/"
+                   target="_blank" rel="noopener"
+                   aria-label="YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+                <a href="https://x.com/"
+                   target="_blank" rel="noopener"
+                   aria-label="X">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
             </div>
 
-        </aside>
-
-    </section>
-
-
-    <!-- Multimedia -->
-    <section class="content-section media-section">
-
-        <div class="heading">
-            <p class="label">EXTRA MATERIALS</p>
-            <h2>Learn in different ways</h2>
-            <p>Some additional media to use while studying.</p>
         </div>
 
-        <div class="media-list">
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
 
-            <article>
-                <h3>Video resource</h3>
-                <p>A sample video for the learning library.</p>
+            <p>© 2026 LearnSpace. All rights reserved.</p>
 
-                <video controls>
-                    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
-                            type="video/mp4">
-                    Your browser does not support video.
-                </video>
-            </article>
-
-            <article>
-                <h3>Audio resource</h3>
-                <p>A sample audio track for listening practice.</p>
-
-                <audio controls>
-                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
-                            type="audio/mpeg">
-                    Your browser does not support audio.
-                </audio>
-            </article>
+            <p>Learn. Explore. Grow.</p>
 
         </div>
 
-    </section>
+    </footer>
 
-</main>
+    <!-- LIMIT VIDEO AND AUDIO PLAYBACK TO 10 SECONDS -->
+    <script>
 
+        // VIDEO: STOP AFTER 10 SECONDS
+        const studyVideo = document.getElementById("studyVideo");
 
-<footer id="about">
+        studyVideo.addEventListener("timeupdate", function () {
+            if (studyVideo.currentTime >= 10) {
+                studyVideo.pause();
+                studyVideo.currentTime = 0;
+            }
+        });
 
-    <div class="footer-top">
-        <div>
-            <h2>learnspace</h2>
-            <p>A student learning resource platform.</p>
-        </div>
+        // AUDIO: STOP AFTER 10 SECONDS
+        const studyAudio = document.getElementById("studyAudio");
 
-        <div class="footer-nav">
-            <a href="#home">Home</a>
-            <a href="#courses">Courses</a>
-            <a href="#subjects">Subjects</a>
-            <a href="#resources">Resources</a>
-        </div>
-    </div>
+        studyAudio.addEventListener("timeupdate", function () {
+            if (studyAudio.currentTime >= 10) {
+                studyAudio.pause();
+                studyAudio.currentTime = 0;
+            }
+        });
 
-    <p class="copyright">
-        © 2026 LearnSpace | Student Learning Platform
-    </p>
-
-</footer>
+    </script>
 
 </body>
 </html>
