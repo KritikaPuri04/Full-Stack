@@ -3,487 +3,650 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LearnSpace - Online Learning Platform</title>
+    <title>ARTELIER — A Space for Art Students</title>
 
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Permanent+Marker&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
+
 <body>
 
     <!-- HEADER -->
-    <header>
-        <a href="#home" class="logo">
-            <i class="fa-solid fa-graduation-cap"></i> LearnSpace
-        </a>
+    <header class="header">
+
+        <a href="#home" class="logo">ARTELIER<span>®</span></a>
 
         <nav>
-            <a href="#home">Home</a>
-            <a href="#categories">Categories</a>
-            <a href="#courses">Courses</a>
+            <a href="#explore">Explore</a>
+            <a href="#lessons">Lessons</a>
+            <a href="#practice">Practice</a>
             <a href="#resources">Resources</a>
         </nav>
 
-        <a href="#courses" class="button">Explore Courses</a>
+        <a href="#practice" class="header-button">START CREATING ↗</a>
+
     </header>
 
-    <!-- HERO SECTION -->
-    <section class="hero" id="home">
 
-        <div class="hero-text">
-            <p class="small-heading">WELCOME TO LEARNSPACE</p>
+    <main>
 
-            <h1>
-                Learn New Skills.
-                <span>Build Your Future.</span>
-            </h1>
+        <!-- HERO -->
+        <section class="hero" id="home">
 
-            <p>
-                Explore online courses, educational videos, study notes
-                and audio resources to improve your knowledge and skills.
-            </p>
+            <div class="hero-left">
 
-            <form class="search-box" action="#courses">
-                <input type="text" placeholder="Search for a course..." aria-label="Search for a course">
-                <button class="button" type="submit">Search</button>
-            </form>
+                <p class="eyebrow">
+                    A CREATIVE SPACE FOR CURIOUS MINDS — VOL. 01
+                </p>
 
-            <p class="students">
-                <i class="fa-solid fa-users"></i>
-                Learning made simple for everyone.
-            </p>
-        </div>
+                <h1>
+                    MAKE<br>
+                    SOMETHING<br>
+                    <span>MATTERS.</span>
+                </h1>
 
-        <figure class="hero-image">
-            <img src="https://media.vitecoelearning.eu/vitecoelearning.eu/wp-content/uploads/2023/09/e-learning-1-sito-EN.jpg"
-                 alt="E-learning and digital education">
-            <figcaption>Learn, explore and grow with LearnSpace.</figcaption>
-        </figure>
+                <p class="hero-description">
+                    A place for art students to explore techniques,
+                    collect inspiration and develop their own creative style.
+                    Start with an idea. See where it takes you.
+                </p>
 
-    </section>
+                <a href="#explore" class="dark-button">
+                    EXPLORE THE STUDIO
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
 
-    <!-- STATISTICS -->
-    <section class="stats">
+            </div>
 
-        <article>
-            <h2>100+</h2>
-            <p>Learning Resources</p>
-        </article>
 
-        <article>
-            <h2>20+</h2>
-            <p>Courses</p>
-        </article>
+            <div class="hero-right">
 
-        <article>
-            <h2>6</h2>
-            <p>Categories</p>
-        </article>
-
-        <article>
-            <h2>24/7</h2>
-            <p>Learn Anytime</p>
-        </article>
-
-    </section>
-
-    <!-- CATEGORIES -->
-    <section class="section" id="categories">
-
-        <div class="heading">
-            <p class="small-heading">EXPLORE SUBJECTS</p>
-            <h2>Browse Learning Categories</h2>
-            <p>Explore different subjects and find something new to learn.</p>
-        </div>
-
-        <div class="category-grid">
-
-            <article class="category-card">
-                <i class="fa-solid fa-code"></i>
-                <h3>Programming</h3>
-                <p>Learn coding skills.</p>
-            </article>
-
-            <article class="category-card">
-                <i class="fa-solid fa-palette"></i>
-                <h3>Design</h3>
-                <p>Explore creativity.</p>
-            </article>
-
-            <article class="category-card">
-                <i class="fa-solid fa-database"></i>
-                <h3>Technology</h3>
-                <p>Discover technology.</p>
-            </article>
-
-            <article class="category-card">
-                <i class="fa-solid fa-chart-line"></i>
-                <h3>Business</h3>
-                <p>Learn business skills.</p>
-            </article>
-
-            <article class="category-card">
-                <i class="fa-solid fa-language"></i>
-                <h3>Languages</h3>
-                <p>Learn new languages.</p>
-            </article>
-
-            <article class="category-card">
-                <i class="fa-solid fa-book-open"></i>
-                <h3>Education</h3>
-                <p>Expand your knowledge.</p>
-            </article>
-
-        </div>
-
-    </section>
-
-    <!-- COURSES -->
-    <section class="section" id="courses">
-
-        <div class="heading">
-            <p class="small-heading">POPULAR COURSES</p>
-            <h2>Explore Our Courses</h2>
-            <p>Start learning new skills with these featured courses.</p>
-        </div>
-
-        <div class="course-grid">
-
-            <article class="course-card">
-
-                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=800&q=80"
-                     alt="Programming on a computer">
-
-                <div class="course-content">
-                    <p class="course-category">Programming</p>
-
-                    <h3>Introduction to Python</h3>
-
-                    <p>
-                        Learn Python programming, basic syntax,
-                        variables and simple programs.
-                    </p>
-
-                    <p class="rating">
-                        <i class="fa-solid fa-star"></i> Beginner Level
-                    </p>
-
-                    <a href="#resources" class="button">Start Learning</a>
+                <div class="hero-note">
+                    ART IS A PROCESS, NOT A FINISH LINE.
                 </div>
 
-            </article>
+                <img src="home.jpg"
+                     alt="Creative artwork and inspiration">
 
-            <article class="course-card">
-
-                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"
-                     alt="Web development workspace">
-
-                <div class="course-content">
-                    <p class="course-category">Web Development</p>
-
-                    <h3>HTML & CSS</h3>
-
-                    <p>
-                        Learn how to build websites using HTML
-                        and CSS.
-                    </p>
-
-                    <p class="rating">
-                        <i class="fa-solid fa-star"></i> Beginner Level
-                    </p>
-
-                    <a href="#resources" class="button">Start Learning</a>
+                <div class="hero-sticker">
+                    KEEP<br>MAKING!
                 </div>
 
-            </article>
+                <p class="image-caption">
+                    FIG. 01 — COLLECT IDEAS. EXPERIMENT. REPEAT.
+                </p>
 
-            <article class="course-card">
+            </div>
 
-                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80"
-                     alt="Data charts and analytics">
+        </section>
 
-                <div class="course-content">
-                    <p class="course-category">Data</p>
 
-                    <h3>Data Analysis Basics</h3>
+        <!-- TICKER -->
+        <div class="ticker">
 
-                    <p>
-                        Understand data, charts and the basics
-                        of analysing information.
-                    </p>
-
-                    <p class="rating">
-                        <i class="fa-solid fa-star"></i> Beginner Level
-                    </p>
-
-                    <a href="#resources" class="button">Start Learning</a>
-                </div>
-
-            </article>
+            <span>DRAW</span>
+            <span>✳</span>
+            <span>OBSERVE</span>
+            <span>✳</span>
+            <span>EXPERIMENT</span>
+            <span>✳</span>
+            <span>CREATE</span>
+            <span>✳</span>
+            <span>REPEAT</span>
 
         </div>
 
-    </section>
 
-    <!-- LEARNING RESOURCES -->
-    <section class="section" id="resources">
+        <!-- EXPLORE -->
+        <section class="section" id="explore">
 
-        <div class="heading">
-            <p class="small-heading">LEARNING MATERIALS</p>
-            <h2>Learning Resources</h2>
-            <p>Learn through notes, video lessons and audio materials.</p>
-        </div>
+            <div class="section-heading">
 
-        <div class="resource-layout">
+                <div>
+                    <p class="eyebrow">01 / THE CREATIVE TOOLKIT</p>
+                    <h2>EXPLORE THE<br>STUDIO.</h2>
+                </div>
 
-            <!-- STUDY NOTES -->
-            <div class="resource-content">
+                <p class="section-intro">
+                    Every artist starts somewhere. Find the materials,
+                    ideas and techniques that help you get started.
+                </p>
 
-                <article class="resource-card">
+            </div>
 
-                    <i class="fa-solid fa-book"></i>
 
-                    <div>
-                        <h3>Study Notes</h3>
+            <div class="explore-grid">
 
-                        <p>
-                            Use study notes to revise important concepts
-                            and improve your understanding.
-                        </p>
+                <article class="explore-card materials-card">
 
-                        <ul>
-                            <li>Programming fundamentals</li>
-                            <li>Web development notes</li>
-                            <li>Study and revision tips</li>
-                        </ul>
+                    <img src="art-materials.jpg"
+                         alt="Paints and art materials">
 
-                        <a href="https://www.w3schools.com/"
-                           target="_blank" rel="noopener">
-                            Explore Study Notes
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
+                    <div class="card-number">01</div>
+
+                    <div class="card-content">
+                        <p>MATERIAL GUIDE</p>
+                        <h3>Know your tools.</h3>
+                        <a href="#lessons">EXPLORE MATERIALS ↗</a>
                     </div>
 
                 </article>
 
-                <!-- VIDEO LEARNING -->
-                <article class="resource-card">
 
-                    <i class="fa-solid fa-video"></i>
+                <article class="explore-card colour-card">
 
-                    <div class="resource-details">
-                        <h3>Video Learning</h3>
+                    <img src="color-study.jpg"
+                         alt="Colour study and drawing">
 
-                        <p>
-                            Watch a short video to explore visual learning
-                            and educational content.
-                        </p>
+                    <div class="card-number">02</div>
 
-                        <video id="studyVideo" controls playsinline preload="metadata">
-                            <source src="online-learning.mp4" 
-                                    type="video/mp4">
-                            Your browser does not support video playback.
-                        </video>
-                        
-                        <p class="media-caption">
-                            <i class="fa-solid fa-circle-play"></i>
-                            Short video lesson
-                        </p>
+                    <div class="card-content">
+                        <p>COLOUR & THEORY</p>
+                        <h3>Play with colour.</h3>
+                        <a href="#experiments">DISCOVER COLOUR ↗</a>
                     </div>
 
                 </article>
 
-                <!-- AUDIO LEARNING -->
-                <article class="resource-card">
 
-                    <i class="fa-solid fa-headphones"></i>
+                <article class="explore-card research-card">
 
-                    <div class="resource-details">
-                        <h3>Study Podcast</h3>
+                    <img src="visual-research.jpg"
+                         alt="Visual research and creative inspiration">
 
-                        <p>
-                            Listen to a short audio clip while studying
-                            or revising your lessons.
-                        </p>
+                    <div class="card-number">03</div>
 
-                        <audio id="studyAudio" controls preload="metadata">
-                            <source src="study-audio.mp3" type="audio/mpeg">
-                            Your browser does not support audio.
-                        </audio>
-
-                        <p class="media-caption">
-                            <i class="fa-solid fa-headphones"></i>
-                            10-second listening clip
-                        </p>
+                    <div class="card-content">
+                        <p>VISUAL RESEARCH</p>
+                        <h3>Find inspiration.</h3>
+                        <a href="#gallery">VIEW IDEAS ↗</a>
                     </div>
 
                 </article>
 
             </div>
 
-            <!-- SIDEBAR -->
-            <aside>
+        </section>
 
-                <h2><i class="fa-solid fa-calendar-check"></i> Weekly Study Plan</h2>
 
-                <ul class="study-list">
+        <!-- LESSONS -->
+        <section class="lessons-section" id="lessons">
 
-                    <li>
-                        <i class="fa-solid fa-code"></i>
-                        Monday - Programming
-                    </li>
+            <div class="section-heading">
 
-                    <li>
-                        <i class="fa-solid fa-globe"></i>
-                        Tuesday - Web Development
-                    </li>
+                <div>
+                    <p class="eyebrow">02 / LEARN BY DOING</p>
+                    <h2>THE ART<br>CLASSROOM.</h2>
+                </div>
 
-                    <li>
-                        <i class="fa-solid fa-database"></i>
-                        Wednesday - Database
-                    </li>
+                <p class="section-intro">
+                    Build your creative skills one small lesson at a time.
+                    No experience needed, just a willingness to try.
+                </p>
 
-                    <li>
-                        <i class="fa-solid fa-palette"></i>
-                        Thursday - Design
-                    </li>
+            </div>
 
-                    <li>
-                        <i class="fa-solid fa-book"></i>
-                        Friday - Revision
-                    </li>
 
-                </ul>
+            <div class="lesson-list">
 
-                <div class="announcement">
+                <a href="#practice" class="lesson-row">
+                    <span class="lesson-number">01</span>
+                    <span class="lesson-title">Drawing & Sketching</span>
+                    <span class="lesson-description">
+                        Lines, shapes and observation
+                    </span>
+                    <span class="lesson-arrow">↗</span>
+                </a>
 
-                    <h3>
-                        <i class="fa-solid fa-bullhorn"></i>
-                        Announcement
-                    </h3>
+
+                <a href="#experiments" class="lesson-row">
+                    <span class="lesson-number">02</span>
+                    <span class="lesson-title">Painting & Colour</span>
+                    <span class="lesson-description">
+                        Mixing, shading and colour theory
+                    </span>
+                    <span class="lesson-arrow">↗</span>
+                </a>
+
+
+                <a href="#gallery" class="lesson-row">
+                    <span class="lesson-number">03</span>
+                    <span class="lesson-title">Craft & Mixed Media</span>
+                    <span class="lesson-description">
+                        Combine materials and textures
+                    </span>
+                    <span class="lesson-arrow">↗</span>
+                </a>
+
+
+                <a href="#resources" class="lesson-row">
+                    <span class="lesson-number">04</span>
+                    <span class="lesson-title">Digital Illustration</span>
+                    <span class="lesson-description">
+                        Explore digital art techniques
+                    </span>
+                    <span class="lesson-arrow">↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRACTICE -->
+        <section class="practice-section" id="practice">
+
+            <div class="practice-top">
+
+                <div>
+                    <p class="eyebrow">03 / YOUR PRACTICE DESK</p>
+                    <h2>
+                        LESS THINKING.<br>
+                        <span>MORE MAKING.</span>
+                    </h2>
+                </div>
+
+                <div class="practice-note">
+                    <span>✳</span>
+                    You don't have to be good at it.<br>
+                    You just have to begin.
+                </div>
+
+            </div>
+
+
+            <div class="practice-grid">
+
+                <article class="practice-item">
+
+                    <span class="task-label">QUICK EXERCISE / 01</span>
+
+                    <h3>One-Minute<br>Sketch</h3>
 
                     <p>
-                        Explore new courses and learning materials
-                        to improve your knowledge.
+                        Choose an object near you and draw it
+                        without lifting your pencil.
+                    </p>
+
+                    <span class="task-time">01 MINUTE</span>
+
+                </article>
+
+
+                <article class="practice-item">
+
+                    <span class="task-label">QUICK EXERCISE / 02</span>
+
+                    <h3>Colour<br>Collection</h3>
+
+                    <p>
+                        Find five colours around you and create
+                        a small colour palette.
+                    </p>
+
+                    <span class="task-time">05 MINUTES</span>
+
+                </article>
+
+
+                <article class="practice-item">
+
+                    <span class="task-label">QUICK EXERCISE / 03</span>
+
+                    <h3>Texture<br>Hunt</h3>
+
+                    <p>
+                        Draw three different textures using
+                        only lines and dots.
+                    </p>
+
+                    <span class="task-time">05 MINUTES</span>
+
+                </article>
+
+            </div>
+
+
+            <div class="challenge">
+
+                <div>
+                    <p class="eyebrow">TODAY'S CREATIVE CHALLENGE</p>
+                    <h3>
+                        Draw something ordinary in an unusual way.
+                    </h3>
+                </div>
+
+                <span class="challenge-star">✳</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPERIMENTS -->
+        <section class="section experiments-section" id="experiments">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">04 / PLAY WITH IDEAS</p>
+                    <h2>THE EXPERIMENT<br>TABLE.</h2>
+                </div>
+
+                <p class="section-intro">
+                    There are no wrong answers here. Try something new,
+                    make a mess and see what happens.
+                </p>
+
+            </div>
+
+
+            <div class="experiment-grid">
+
+                <div class="experiment experiment-one">
+
+                    <div class="shape-circle"></div>
+
+                    <p>01 — SHAPES</p>
+                    <h3>Build with<br>basic forms.</h3>
+
+                </div>
+
+
+                <div class="experiment experiment-two">
+
+                    <div class="colour-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <p>02 — COLOUR</p>
+                    <h3>Mix something<br>unexpected.</h3>
+
+                </div>
+
+
+                <div class="experiment experiment-three">
+
+                    <div class="texture-lines">/////</div>
+
+                    <p>03 — TEXTURE</p>
+                    <h3>Look closer.<br>Notice details.</h3>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- GALLERY -->
+        <section class="gallery-section" id="gallery">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">05 / VISUAL INSPIRATION</p>
+                    <h2>COLLECT WHAT<br>YOU LOVE.</h2>
+                </div>
+
+                <p class="section-intro">
+                    Inspiration can come from anywhere.
+                    Keep looking, collecting and observing.
+                </p>
+
+            </div>
+
+
+            <div class="gallery-text-grid">
+
+                <article class="gallery-note gallery-note-one">
+
+                    <span class="gallery-note-number">01</span>
+
+                    <p>LOOK CLOSER</p>
+
+                    <h3>Notice the little things.</h3>
+
+                    <span class="gallery-note-detail">
+                        Shapes, shadows, patterns and everyday objects
+                        can become the beginning of an idea.
+                    </span>
+
+                    <span class="gallery-note-symbol">✳</span>
+
+                </article>
+
+
+                <article class="gallery-note gallery-note-two">
+
+                    <span class="gallery-note-number">02</span>
+
+                    <p>KEEP COLLECTING</p>
+
+                    <h3>Save what catches your eye.</h3>
+
+                    <span class="gallery-note-detail">
+                        Colours, photographs, textures and designs
+                        can help you build your own visual collection.
+                    </span>
+
+                    <span class="gallery-note-symbol">↗</span>
+
+                </article>
+
+
+                <article class="gallery-note gallery-note-three">
+
+                    <span class="gallery-note-number">03</span>
+
+                    <p>MAKE IT YOURS</p>
+
+                    <h3>Turn inspiration into something new.</h3>
+
+                    <span class="gallery-note-detail">
+                        Experiment with the things you collect
+                        and let your own style develop over time.
+                    </span>
+
+                    <span class="gallery-note-symbol">✳</span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESOURCE ROOM -->
+        <section class="resources-section" id="resources">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">06 / WATCH, LISTEN & LEARN</p>
+                    <h2>THE RESOURCE<br>ROOM.</h2>
+                </div>
+
+                <p class="section-intro">
+                    Take a break, watch a demonstration or put on
+                    something to listen to while you create.
+                </p>
+
+            </div>
+
+
+            <div class="media-grid">
+
+                <!-- VIDEO SECTION -->
+                <div class="media-box video-box">
+
+                    <div class="media-heading">
+                        <span>WATCH / 01</span>
+                        <span>VIDEO LESSON</span>
+                    </div>
+
+                    <video controls preload="metadata">
+
+                        <source src="video.mp4" type="video/mp4">
+
+                        Your browser does not support this video.
+
+                    </video>
+
+                    <h3>Watch. Learn. Try it yourself.</h3>
+
+                    <p>
+                        A visual learning resource to help you
+                        explore and practise creative techniques.
                     </p>
 
                 </div>
 
-            </aside>
 
-        </div>
+                <!-- AUDIO SECTION -->
+                <div class="media-box audio-box">
 
-    </section>
+                    <div class="media-heading">
+                        <span>LISTEN / 02</span>
+                        <span>AUDIO RESOURCE</span>
+                    </div>
 
-    <!-- BOTTOM SECTION -->
-    <section class="bottom-section">
+                    <div class="audio-artwork">
 
-        <div>
-            <h2>Start Your Learning Journey Today!</h2>
+                        <i class="fa-solid fa-headphones"></i>
 
-            <p>
-                Explore new skills, learn at your own pace
-                and build your future with LearnSpace.
-            </p>
-        </div>
+                        <p>STUDIO SOUNDS</p>
 
-        <a href="#courses" class="button">Explore Courses</a>
+                    </div>
 
-    </section>
+                    <h3>A little background sound.</h3>
 
-    <!-- FOOTER -->
-    <footer>
+                    <p>
+                        Listen while you sketch, paint or work
+                        on your next creative idea.
+                    </p>
 
-        <div class="footer-content">
+                    <audio controls preload="metadata">
 
-            <!-- ABOUT LEARNSPACE -->
-            <div>
+                        <source src="audio.mp3" type="audio/mpeg">
+
+                        Your browser does not support this audio.
+
+                    </audio>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- NOTEBOOK -->
+        <section class="notebook-section">
+
+            <div class="notebook-content">
+
+                <p class="eyebrow">07 / A NOTE TO YOURSELF</p>
+
                 <h2>
-                    <i class="fa-solid fa-graduation-cap"></i>
-                    LearnSpace
+                    MAKE ROOM<br>
+                    FOR <span>IDEAS.</span>
                 </h2>
 
                 <p>
-                    An online learning platform that helps students
-                    explore courses, study notes, videos and audio resources.
+                    Keep a sketchbook. Save references.
+                    Write down the strange ideas. Your creative
+                    journey is made up of all the little things you try.
                 </p>
+
+                <a href="#home" class="dark-button">
+                    BACK TO THE TOP
+                    <i class="fa-solid fa-arrow-up"></i>
+                </a>
+
             </div>
 
-            <!-- SOCIAL MEDIA ICONS -->
-            <div class="social-links">
 
-                <a href="https://www.instagram.com/"
-                   target="_blank" rel="noopener"
-                   aria-label="Instagram">
-                    <i class="fa-brands fa-instagram"></i>
+            <div class="notebook-mark">
+                <span>IDEAS</span>
+                <span>GROW</span>
+                <span>HERE.</span>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <div class="footer-left">
+
+                <a href="#home" class="logo footer-logo">
+                    ARTELIER<span>®</span>
                 </a>
 
-                <a href="https://www.facebook.com/"
-                   target="_blank" rel="noopener"
-                   aria-label="Facebook">
-                    <i class="fa-brands fa-facebook"></i>
-                </a>
+            </div>
 
-                <a href="https://www.linkedin.com/"
-                   target="_blank" rel="noopener"
-                   aria-label="LinkedIn">
-                    <i class="fa-brands fa-linkedin"></i>
-                </a>
+
+            <div class="footer-centre">
+
+                <span class="footer-line"></span>
+
+                <p>
+                    A CREATIVE SPACE FOR THE ARTISTS IN PROGRESS.
+                </p>
+
+                <span class="footer-line"></span>
+
+            </div>
+
+
+            <div class="footer-social">
 
                 <a href="https://www.youtube.com/"
-                   target="_blank" rel="noopener"
+                   target="_blank"
                    aria-label="YouTube">
+
                     <i class="fa-brands fa-youtube"></i>
+
                 </a>
 
-                <a href="https://x.com/"
-                   target="_blank" rel="noopener"
-                   aria-label="X">
-                    <i class="fa-brands fa-x-twitter"></i>
+
+                <a href="https://discord.com/"
+                   target="_blank"
+                   aria-label="Discord">
+
+                    <i class="fa-brands fa-discord"></i>
+
                 </a>
 
             </div>
 
         </div>
 
-        <!-- FOOTER BOTTOM -->
+
         <div class="footer-bottom">
 
-            <p>© 2026 LearnSpace. All rights reserved.</p>
+            <p>© 2026 ARTELIER. ALL RIGHTS RESERVED.</p>
 
-            <p>Learn. Explore. Grow.</p>
+            <p>MADE FOR THE LOVE OF MAKING.</p>
 
         </div>
 
     </footer>
-
-    <!-- LIMIT VIDEO AND AUDIO PLAYBACK TO 10 SECONDS -->
-    <script>
-
-        // VIDEO: STOP AFTER 10 SECONDS
-        const studyVideo = document.getElementById("studyVideo");
-
-        studyVideo.addEventListener("timeupdate", function () {
-            if (studyVideo.currentTime >= 10) {
-                studyVideo.pause();
-                studyVideo.currentTime = 0;
-            }
-        });
-
-        // AUDIO: STOP AFTER 10 SECONDS
-        const studyAudio = document.getElementById("studyAudio");
-
-        studyAudio.addEventListener("timeupdate", function () {
-            if (studyAudio.currentTime >= 10) {
-                studyAudio.pause();
-                studyAudio.currentTime = 0;
-            }
-        });
-
-    </script>
 
 </body>
 </html>
