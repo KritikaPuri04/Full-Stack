@@ -312,6 +312,73 @@ a {
 }
 
 
+/* PHP COURSE OVERVIEW */
+
+.course-overview {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.course-overview > section {
+    padding: 30px;
+    border: 1px solid var(--black);
+    min-height: 250px;
+}
+
+.course-overview .beginner {
+    background: var(--yellow);
+}
+
+.course-overview .summaries {
+    background: var(--pink);
+}
+
+.course-overview .total {
+    background: var(--blue);
+}
+
+.course-overview .hd {
+    font-size: 19px;
+    margin-bottom: 25px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.course-overview .hd i {
+    margin-right: 8px;
+}
+
+.course-overview ul {
+    list-style: none;
+    padding: 0;
+}
+
+.course-overview li {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(32, 32, 32, 0.3);
+    font-size: 14px;
+}
+
+.course-overview .total span {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.course-overview .total span p {
+    font-size: 65px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.course-overview .weeks {
+    font-family: var(--mono);
+    font-size: 14px;
+}
+
+
 /* LESSONS */
 
 .lessons-section {
@@ -675,7 +742,7 @@ a {
     margin: 8px 0 15px;
 }
 
-/* AUDIO ARTWORK - ORIGINAL HEADPHONES DESIGN */
+/* AUDIO ARTWORK */
 
 .audio-artwork {
     height: 220px;
@@ -917,12 +984,6 @@ audio {
         max-width: 35px;
     }
 
-    .footer-bottom {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 12px;
-    }
-
 }
 
 
@@ -1084,6 +1145,18 @@ audio {
         margin-top: 20px;
     }
 
+    /* PHP CARDS ON MOBILE */
+
+    .course-overview {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .course-overview > section {
+        min-height: auto;
+        padding: 25px;
+    }
+
 }
 
 
@@ -1115,6 +1188,14 @@ audio {
 
     .footer-social a {
         font-size: 21px;
+    }
+
+    .course-overview .hd {
+        font-size: 17px;
+    }
+
+    .course-overview .total span p {
+        font-size: 55px;
     }
 
 }
